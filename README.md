@@ -11,7 +11,7 @@ interaktive HTML-Seite.
 
 | Modul | Beschreibung |
 |---|---|
-| **SNMP-Entdeckung** | Geräte per SNMPv2c/v3 abfragen: Systemname, Beschreibung, Interfaces |
+| **SNMP-Entdeckung** | Geräte per SNMPv2c abfragen (SNMPv3 geplant): Systemname, Beschreibung, Interfaces |
 | **LLDP-Auswertung** | IEEE-802.1AB-Nachbarn erkennen (herstellerunabhängig) |
 | **CDP-Auswertung** | Cisco Discovery Protocol – Nachbarn auf Cisco-Geräten |
 | **Topologie-Aufbau** | NetworkX-Graph aus Geräten und Verbindungen aufbauen |
